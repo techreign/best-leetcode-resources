@@ -1,3 +1,10 @@
+> **Want real interview questions from the companies on this list?**
+> [LeakCode](https://leakcode.dev) collects 60,000+ actual interview questions from 2,000+ companies across 7 sources including [LeetCode Discuss](https://leakcode.dev/sources), [1Point3Acres](https://leakcode.dev/blog/1point3acres-explained), and Reddit. Free to search at [leakcode.dev](https://leakcode.dev).
+>
+> Browse by company: [Amazon](https://leakcode.dev/company/amazon) · [Google](https://leakcode.dev/company/google) · [Meta](https://leakcode.dev/company/meta) · [Microsoft](https://leakcode.dev/company/microsoft) · [Apple](https://leakcode.dev/company/apple) · [Netflix](https://leakcode.dev/company/netflix)
+
+---
+
 # Best LeetCode Resources
 This repository contains the best resources for coding interview prep and mastering leetcode. 
 
